@@ -201,7 +201,7 @@ Name    |    Description
 [PicoCTF](https://picoctf.org/) | CTF hosted by Carnegie Mellon, occurs yearly, account required.
 [pwnable.kr](http://pwnable.kr/) | Don't let the cartoon characters fool you, this is a serious CTF site that will teach you a lot, account required
 [pwnable.tw](http://pwnable.tw/) | hosts 27 challenges accompanied with writeups, account required
-[Ringzer0 Team](https://ringzer0team.com/challenges) | an account based CTF site, hosting over 272 challenges
+[Ringzer0 Team, now TrueCyber](https://truecyber.world/) | an account based CTF site, hosting over 272 challenges
 [ROP Emporium](https://ropemporium.com/) | Return Oriented Programming challenges
 [SmashTheStack](https://www.smashthestack.org/) | hosts various challenges, similar to OverTheWire, users must SSH into the machines and progress in levels
 [Vulnhub](https://www.vulnhub.com/) | site hosts a ton of different vulnerable Virtual Machine images, download and get hacking
@@ -212,7 +212,7 @@ Name    |    Description
 [Windows / Linux Local Privilege Escalation Workshop](https://github.com/sagishahar/lpeworkshop) | Practice your Linux and Windows privilege escalation
 [Hacking Articles](https://www.hackingarticles.in/category/ctf-challenges/) | CTF Brief Write up collection with a lot of screenshots good for begginers
 [Hacker101 CTF](https://ctf.hacker101.com/) | CTF hosted by HackerOne, always online. You will receive invitations to some private programs on HackerOne platform as a reward.
-[Hacking Lab](https://www.hacking-lab.com/index.html) | European platform hosting lots of riddles, challenges and competitions
+[Hacking Lab](https://www.hacking-lab.com/) | European platform hosting lots of riddles, challenges and competitions
 [Portswigger Web Security Academy](https://portswigger.net/web-security) | Best free platform for learning web pentesting, account required
 [CTF 101](https://ctf101.org/) | Intro guide to CTFs covering common categories (crypto, forensics, web, pwn, RE) with worked examples
 [Hopper's Roppers CTF](https://www.hoppersroppers.org/ctf/) | Self-paced CTF course companion to the Hopper's Roppers training
@@ -256,7 +256,7 @@ Name    |    Description
 [Abusing SUDO (Linux Privilege Escalation)](http://touhidshaikh.com/blog/?p=790) | Abusing SUDO (Linux Privilege Escalation)
 [AutoLocalPrivilegeEscalation](https://github.com/ngalongc/AutoLocalPrivilegeEscalation) | automated scripts that downloads and compiles from exploitdb
 [Basic linux privilege escalation](https://blog.g0tmi1k.com/2011/08/basic-linux-privilege-escalation/) | basic linux exploitation, also covers Windows
-[Windows Local Privilege Escalation (HackTricks)](https://book.hacktricks.wiki/en/windows-hardening/windows-local-privilege-escalation/index.html) | Comprehensive, up-to-date checklist of Windows privilege escalation vectors
+[Windows Local Privilege Escalation (HackTricks)](https://hacktricks.wiki/en/windows-hardening/windows-local-privilege-escalation/index.html) | Comprehensive, up-to-date checklist of Windows privilege escalation vectors
 [Editing /etc/passwd File for Privilege Escalation](http://www.hackingarticles.in/editing-etc-passwd-file-for-privilege-escalation/) | Editing /etc/passwd File for Privilege Escalation
 [Linux Privilege Escalation ](https://securityweekly.com/2017/12/17/linux-privilege-escalation-tradecraft-security-weekly-22/) | Linux Privilege Escalation – Tradecraft Security Weekly (Video)
 [Linux Privilege Escalation Check Script](https://github.com/sleventyeleven/linuxprivchecker) | a simple linux PE check script
@@ -266,7 +266,7 @@ Name    |    Description
 [Linux Privilege Escalation via Dynamically Linked Shared Object Library](https://www.contextis.com/blog/linux-privilege-escalation-via-dynamically-linked-shared-object-library) | How RPATH and Weak File Permissions can lead to a system compromise.
 [Local Linux Enumeration & Privilege Escalation Cheatsheet](https://www.rebootuser.com/?p=1623) | good resources that could be compiled into a script
 [PEASS-ng (Privilege Escalation Awesome Scripts)](https://github.com/carlospolop/PEASS-ng) | actively maintained privilege escalation enumeration scripts for Windows, Linux, and macOS
-[Linux Privilege Escalation (HackTricks)](https://book.hacktricks.wiki/en/linux-hardening/privilege-escalation/index.html) | extensive, maintained reference covering common Linux privilege escalation methods with examples
+[Linux Privilege Escalation (HackTricks)](https://hacktricks.wiki/en/linux-hardening/linux-basics/linux-privilege-escalation/index.html) | extensive, maintained reference covering common Linux privilege escalation methods with examples
 [RootHelper](https://github.com/NullArray/RootHelper) | a tool that runs various enumeration scripts to check for privilege escalation
 [Unix privesc checker](http://pentestmonkey.net/tools/audit/unix-privesc-check) | a script that checks for PE vulnerabilities on a system
 [Windows exploits, mostly precompiled.](https://github.com/abatchy17/WindowsExploits) | precompiled windows exploits, could be useful for reverse engineering too
