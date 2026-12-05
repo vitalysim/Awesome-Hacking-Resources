@@ -108,6 +108,7 @@ Name | Description
 ---- | ----
 [NMAP](https://nmap.org/) | The industry standard in network/port scanning.  Widely used.
 [Wireshark](https://www.wireshark.org/) | A versatile and feature-packed packet sniffing/analysis tool.  
+[Subdomain Finder MCP](https://github.com/theluckystrike/subdomain-finder-mcp) | Passive subdomain enumeration from Certificate Transparency logs, DNS resolution, and attack surface summaries over Model Context Protocol without API keys.
 
 ### Source Code Analysis Tools
 Name | Description
