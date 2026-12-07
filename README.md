@@ -346,6 +346,7 @@ Name    |    Description
 [Adversarial Robustness Toolbox (ART)](https://github.com/Trusted-AI/adversarial-robustness-toolbox) | Linux Foundation library covering evasion, poisoning, extraction, and inference attacks across all major ML frameworks.
 [CleverHans](https://github.com/cleverhans-lab/cleverhans) | Classic library for crafting adversarial examples against image models.
 [AI Exploits (Protect AI)](https://github.com/protectai/ai-exploits) | Collection of real, working exploits for vulnerabilities found in AI/ML tools and platforms.
+[Agent Attribution Radar](https://github.com/xgbtxy/agent-attribution-radar) | Zero-dependency AI agent behavioral attribution, exact SHAP forensics, and early-warning anomaly detection for AI security testing and incident response.
 
 #### Sharpening Your Skills
 Name    |    Description
