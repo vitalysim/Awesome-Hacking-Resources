@@ -112,6 +112,7 @@ Name | Description
 ### Source Code Analysis Tools
 Name | Description
 ---- | ----
+[ap (Agent Primitives)](https://github.com/xgbtxy/ap) | Zero-dependency pure-Rust 10-language AST & Solidity cross-contract CEI static analyzer, FTS5 log sieve, headless CDP QA probe, and 37-tool MCP server (MIT)
 [pyup](https://pyup.io/) | Automated Security and Dependency Updates
 [RIPS](https://www.ripstech.com/) | PHP Security Analysis
 [Retire.js](http://retirejs.github.io/retire.js/) | detecting the use of JavaScript libraries with known vulnerabilities
