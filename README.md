@@ -337,6 +337,7 @@ Name    |    Description
 #### Tools (Offensive)
 Name    |    Description
 ----    |    ----
+- [x402.fored.id](https://x402.fored.id/) - 89+ pay-per-call HTTP 402 (Base USDC) & Streamable HTTP [MCP](https://x402.fored.id/mcp) security audit APIs (173 MCP tools) for TLS/X.509, HTTP headers, CSP, CORS, JWT, OpenAPI, DNSSEC, IaC, and Web3 checks.
 [Garak](https://github.com/leondz/garak) | Most mature open-source LLM vulnerability scanner. Probes for prompt injection, jailbreaks, data leakage, hallucination, toxicity.
 [PyRIT](https://github.com/Azure/PyRIT) | Microsoft's Python Risk Identification Tool for generative AI; supports multi-turn attack orchestration.
 [Promptfoo](https://github.com/promptfoo/promptfoo) | LLM red-team + eval framework with 100+ attack types.
