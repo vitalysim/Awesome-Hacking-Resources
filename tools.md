@@ -122,6 +122,7 @@ Name | Description
 ---- | ----
 [BinNavi](https://github.com/google/binnavi) | BinNavi is a binary analysis IDE that allows to inspect, navigate, edit and annotate control flow graphs and call graphs of disassembled code
 [Radare2](https://github.com/radare/radare2) | Radare2 is a reverse engineering suite which includes a complete toolkit for reverse enigneering needs. 
+[XRef](https://github.com/alex09x/xref) | Command-line cross-references, call graphs and pseudo-C for ELF, Mach-O and PE binaries and .NET assemblies, including stripped builds.
 
 ### Privilege Escalation
 Name | Description
