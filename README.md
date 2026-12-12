@@ -395,6 +395,7 @@ Name    |    Description
 [OWASP Hackademic Challenges project](https://github.com/Hackademic/hackademic/) | web hacking challenges
 [OWASP Mutillidae II](https://sourceforge.net/projects/mutillidae/files/) | another OWASP vulnerable app, lots of documentation.
 [OWASP Juice Shop](https://github.com/juice-shop/juice-shop) | covers the OWASP top 10 vulns
+[Ratchet Station](https://github.com/Curtis-Thomas/ratchet-station) | live OWASP Top 10 (2025) target that gets patched and harder after every captured flag; runs locally with Docker
 [WebGoat: A deliberately insecure Web Application](https://github.com/WebGoat/WebGoat) | maintained by OWASP and designed to to teach web app security
 
 
