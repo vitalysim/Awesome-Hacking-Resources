@@ -308,6 +308,7 @@ Name    |    Description
 [Have I Been Pwned](https://haveibeenpwned.com/) | Check whether emails/usernames appear in known data breaches
 [Hunter.io](https://hunter.io/) | Find and verify professional email addresses tied to a domain
 [Carbon14](https://github.com/Lazza/Carbon14) | OSINT tool for estimating the age of web pages from HTTP metadata
+[Proofile](https://proofile.ai/) | AI-assisted public-records, social handle, and business due diligence OSINT platform with free previews
 
 <p align="right">(<a href="#table-of-contents">back to top</a>)</p>
 
