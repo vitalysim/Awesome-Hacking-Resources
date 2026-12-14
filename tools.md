@@ -107,6 +107,7 @@ Name | Description
 Name | Description
 ---- | ----
 [NMAP](https://nmap.org/) | The industry standard in network/port scanning.  Widely used.
+[QuorumProof Domain Security Audit](https://quorumproof.com/tools/domain-security-audit/) | Free browser lookup for domain DMARC, SPF, DNSSEC, CAA, and SMTP TLS-RPT posture with local draft validation and no signup.
 [Wireshark](https://www.wireshark.org/) | A versatile and feature-packed packet sniffing/analysis tool.  
 
 ### Source Code Analysis Tools
