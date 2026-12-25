@@ -372,6 +372,7 @@ Name    |    Description
 [Embrace The Red](https://embracethered.com/blog/) | Johann Rehberger's blog; deep, practical write-ups of real-world LLM and agent exploitation.
 [Simon Willison — prompt injection](https://simonwillison.net/tags/prompt-injection/) | Running commentary from the person who coined the term; tracks every novel technique.
 [0DIN Blog](https://0din.ai/blog) | Disclosures and write-ups of real AI vulnerabilities from Mozilla's bug-bounty program.
+[Lynx Tech Blog — Security Research](https://blog.lynxflow.co/en/categories/security-research/) | Bilingual AI systems security, Windows WH_MOUSE_LL hook diagnostics, and lightweight open-source defensive tooling notes (RSS available).
 [Indirect Prompt Injection (Greshake et al.)](https://github.com/greshake/llm-security) | Canonical research repo for indirect prompt injection.
 [HackerOne x HTB AI Red Team CTF debrief](https://www.hackthebox.com/blog/ai-red-teaming-ctf) | Lessons from 200+ players in a live LLM jailbreak CTF, mapped to OWASP LLM Top 10.
 
