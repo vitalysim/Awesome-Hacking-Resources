@@ -27,6 +27,16 @@ You are welcome to fork and <a href="contributing.md">contribute</a>.</p>
 
 We also maintain a companion [tools](tools.md) list — contributions welcome there too.
 
+> ### Awesome-Hacking-Resources has a new maintainer
+>
+> Hi everyone! Vitaly ([@vitalysim](https://github.com/vitalysim)) has passed this project on to me, and I'm taking over as its new owner and maintainer.
+>
+> I work in AI and security. I'll build on what you've all created here and take it further, with a growing focus on AI security.
+>
+> A big thank you to Vitaly, and to everyone who contributed, opened an issue or shared the list. You made it what it is, so please keep the ideas and pull requests coming!
+>
+> Julian
+
 ## Table of Contents
  * [📚 Learning the Skills](#-learning-the-skills)
  * [🎥 YouTube Channels](#-youtube-channels)
