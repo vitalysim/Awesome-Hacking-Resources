@@ -89,6 +89,11 @@ Name | Description
 [RSPET](https://github.com/panagiks/RSPET) | RSPET (Reverse Shell and Post Exploitation Tool) is a Python based reverse shell equipped with functionalities that assist in a post exploitation scenario.
 
 
+### OSINT
+Name | Description
+---- | ----
+[UserSearch](https://usersearch.com/) | Username, email and phone research with integrated premium OSINT data; some username checks need no account, while full access requires an account and premium data is paid.
+
 ### Search Engine for Penetration Tester
 Name | Description
 ---- | ----
