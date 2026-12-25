@@ -357,6 +357,11 @@ Name    |    Description
 [CleverHans](https://github.com/cleverhans-lab/cleverhans) | Classic library for crafting adversarial examples against image models.
 [AI Exploits (Protect AI)](https://github.com/protectai/ai-exploits) | Collection of real, working exploits for vulnerabilities found in AI/ML tools and platforms.
 
+#### Tools (Defensive)
+Name    |    Description
+----    |    ----
+[AgentVault](https://github.com/ofraMesseJ/AgentVault) | Open-source (MIT) hardened Python execution sandbox for AI agents enforcing deterministic SQLite WAL spend limits, allowlist guardrails, tool-boundary containment, and an instant kill switch.
+
 #### Sharpening Your Skills
 Name    |    Description
 ----    |    ----
