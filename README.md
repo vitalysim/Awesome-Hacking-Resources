@@ -188,6 +188,7 @@ Name  |  Description
 ### 🎯 Sharpening Your Skills
 Name    |    Description
 ----    |    ----
+[Break the Grader](https://github.com/dmar1313/break-the-grader) | Free open-source challenge: audit a fake company, write findings with proof, and try to get the grading engine to accept information it shouldn't. Unproven points mean a higher tier than you earned — that's the vulnerability. No account required.
 [The cryptopals crypto challenges](http://cryptopals.com/) | A bunch of CTF challenges, all focused on cryptography.
 [Crackmes.one](https://crackmes.one/) | This is a simple place where you can download crackmes to improve your reverse engineering skills.
 [CTFLearn](https://ctflearn.com/) | an account-based ctf site, where users can go in and solve a range of challenges
