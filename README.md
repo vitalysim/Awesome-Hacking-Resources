@@ -318,6 +318,7 @@ Name    |    Description
 [Have I Been Pwned](https://haveibeenpwned.com/) | Check whether emails/usernames appear in known data breaches
 [Hunter.io](https://hunter.io/) | Find and verify professional email addresses tied to a domain
 [Carbon14](https://github.com/Lazza/Carbon14) | OSINT tool for estimating the age of web pages from HTTP metadata
+[secops-mcp-server](https://github.com/bergvictor/secops-mcp-server) | Zero-key MIT MCP server for querying CISA KEV, NIST NVD CVE 2.0, SEC Form 8-K Item 1.05 cyber disclosures, OFAC SDN/crypto sanctions, and domain SPF/DMARC/MX records
 
 <p align="right">(<a href="#table-of-contents">back to top</a>)</p>
 
