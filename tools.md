@@ -112,6 +112,7 @@ Name | Description
 ### Source Code Analysis Tools
 Name | Description
 ---- | ----
+[ap](https://github.com/xgbtxy/ap) | Zero-dependency Rust 10-language tree-sitter AST analyzer, Solidity cross-contract CEI tracer, FTS5 log sieve, and headless CDP security/QA toolkit
 [pyup](https://pyup.io/) | Automated Security and Dependency Updates
 [RIPS](https://www.ripstech.com/) | PHP Security Analysis
 [Retire.js](http://retirejs.github.io/retire.js/) | detecting the use of JavaScript libraries with known vulnerabilities
