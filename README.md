@@ -195,6 +195,7 @@ Name    |    Description
 [CTF365](https://ctf365.com/) | account based ctf site, awarded by Kaspersky, MIT, T-Mobile
 [The enigma group](https://www.enigmagroup.org/) | web application security training, account based, video tutorials
 [Exploit exercises](https://exploit-exercises.com/) | hosts 5 fulnerable virtual machines for you to attack, no account required
+[Ghamura Labs](https://ghamura.com/labs) | free browser-based Linux labs: catch a crypto miner, trace an SSH brute-force attack, no account required
 [Google CTF](https://github.com/google/google-ctf) | Source code of Google 2017, 2018 and 2019 CTF
 [Google CTF 2019](https://capturetheflag.withgoogle.com/) | 2019 edition of the Google CTF contest
 [Google's XSS game](https://xss-game.appspot.com/) | XSS challenges, and potentially a chance to get paid!
