@@ -64,6 +64,7 @@ Name  |  Description
 ----  |  ----
 [CS 642: Intro to Computer Security](http://pages.cs.wisc.edu/~ace/cs642-spring-2016.html) | academic content, full semester course, includes assigned readings, homework and github refs for exploit examples. NO VIDEO LECTURES.
 [CyberSec WTF](https://cybersecurity.wtf) | CyberSec WTF Web Hacking Challenges from Bounty write-ups
+[Cybersecurity Skills](https://github.com/virtualtradrs/cybersecurity-skills) | skill-by-skill guide to eight core security skills: what each level (beginner, intermediate, advanced) requires, free resources per level, and a self-check. Hand-checked links, defensive focus, no exploit code.
 [Cybrary](https://www.cybrary.it/) | coursera style website, lots of user-contributed content, account required, content can be filtered by experience level
 [Free Cyber Security Training](https://www.samsclass.info/) | Academic content, 8 full courses with videos from a quirky instructor sam, links to research, defcon materials and other recommended training/learning
 [Hak5](https://www.hak5.org/) | podcast-style videos covering various topics, has a forum, "metasploit-minute" video series could be useful
